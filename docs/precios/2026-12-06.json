@@ -1,0 +1,1239 @@
+{
+  "date": "2026-12-06",
+  "source": "OMIE",
+  "filename": "marginalpdbc_20261206.1",
+  "updated_at": "2026-12-06T20:45:17.012784",
+  "count": 96,
+  "summary": {
+    "current_hour": 21,
+    "current_price": 0.19237,
+    "next_price": 0.19237,
+    "average_price": 0.21025,
+    "min_price": 0.1666,
+    "max_price": 0.24354,
+    "cheapest_hour": {
+      "hour": 50,
+      "hour_label": "49:00-24:00",
+      "price": 0.1666
+    },
+    "most_expensive_hour": {
+      "hour": 89,
+      "hour_label": "88:00-24:00",
+      "price": 0.24354
+    }
+  },
+  "insights": {
+    "best_hours_1h": [
+      {
+        "hour": 50,
+        "hour_label": "49:00-24:00",
+        "price": 0.1666,
+        "level": "cheap"
+      },
+      {
+        "hour": 49,
+        "hour_label": "48:00-24:00",
+        "price": 0.169,
+        "level": "cheap"
+      },
+      {
+        "hour": 51,
+        "hour_label": "50:00-24:00",
+        "price": 0.169,
+        "level": "cheap"
+      },
+      {
+        "hour": 52,
+        "hour_label": "51:00-24:00",
+        "price": 0.17193,
+        "level": "cheap"
+      },
+      {
+        "hour": 53,
+        "hour_label": "52:00-24:00",
+        "price": 0.17386,
+        "level": "cheap"
+      }
+    ],
+    "best_blocks_2h": [
+      {
+        "start_hour": 49,
+        "end_hour": 50,
+        "start_label": "48:00-24:00",
+        "end_label": "49:00-24:00",
+        "hours": [
+          49,
+          50
+        ],
+        "average_price": 0.1678
+      },
+      {
+        "start_hour": 50,
+        "end_hour": 51,
+        "start_label": "49:00-24:00",
+        "end_label": "50:00-24:00",
+        "hours": [
+          50,
+          51
+        ],
+        "average_price": 0.1678
+      },
+      {
+        "start_hour": 51,
+        "end_hour": 52,
+        "start_label": "50:00-24:00",
+        "end_label": "51:00-24:00",
+        "hours": [
+          51,
+          52
+        ],
+        "average_price": 0.17047
+      },
+      {
+        "start_hour": 48,
+        "end_hour": 49,
+        "start_label": "47:00-24:00",
+        "end_label": "48:00-24:00",
+        "hours": [
+          48,
+          49
+        ],
+        "average_price": 0.17197
+      },
+      {
+        "start_hour": 52,
+        "end_hour": 53,
+        "start_label": "51:00-24:00",
+        "end_label": "52:00-24:00",
+        "hours": [
+          52,
+          53
+        ],
+        "average_price": 0.17289
+      }
+    ],
+    "best_blocks_3h": [
+      {
+        "start_hour": 49,
+        "end_hour": 51,
+        "start_label": "48:00-24:00",
+        "end_label": "50:00-24:00",
+        "hours": [
+          49,
+          50,
+          51
+        ],
+        "average_price": 0.1682
+      },
+      {
+        "start_hour": 50,
+        "end_hour": 52,
+        "start_label": "49:00-24:00",
+        "end_label": "51:00-24:00",
+        "hours": [
+          50,
+          51,
+          52
+        ],
+        "average_price": 0.16918
+      },
+      {
+        "start_hour": 48,
+        "end_hour": 50,
+        "start_label": "47:00-24:00",
+        "end_label": "49:00-24:00",
+        "hours": [
+          48,
+          49,
+          50
+        ],
+        "average_price": 0.17018
+      },
+      {
+        "start_hour": 51,
+        "end_hour": 53,
+        "start_label": "50:00-24:00",
+        "end_label": "52:00-24:00",
+        "hours": [
+          51,
+          52,
+          53
+        ],
+        "average_price": 0.1716
+      },
+      {
+        "start_hour": 52,
+        "end_hour": 54,
+        "start_label": "51:00-24:00",
+        "end_label": "53:00-24:00",
+        "hours": [
+          52,
+          53,
+          54
+        ],
+        "average_price": 0.1736
+      }
+    ],
+    "cheap_hours_count": 22,
+    "medium_hours_count": 33,
+    "expensive_hours_count": 41
+  },
+  "prices": [
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 1,
+      "hour_label": "00:00-01:00",
+      "price_pt_eur_mwh": 242.6,
+      "price_es_eur_mwh": 242.6,
+      "price_es_eur_kwh": 0.2426,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 2,
+      "hour_label": "01:00-02:00",
+      "price_pt_eur_mwh": 240.18,
+      "price_es_eur_mwh": 240.18,
+      "price_es_eur_kwh": 0.24018,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 3,
+      "hour_label": "02:00-03:00",
+      "price_pt_eur_mwh": 237.7,
+      "price_es_eur_mwh": 237.7,
+      "price_es_eur_kwh": 0.2377,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 4,
+      "hour_label": "03:00-04:00",
+      "price_pt_eur_mwh": 233.11,
+      "price_es_eur_mwh": 233.11,
+      "price_es_eur_kwh": 0.23311,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 5,
+      "hour_label": "04:00-05:00",
+      "price_pt_eur_mwh": 233.71,
+      "price_es_eur_mwh": 233.71,
+      "price_es_eur_kwh": 0.23371,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 6,
+      "hour_label": "05:00-06:00",
+      "price_pt_eur_mwh": 228.04,
+      "price_es_eur_mwh": 228.04,
+      "price_es_eur_kwh": 0.22804,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 7,
+      "hour_label": "06:00-07:00",
+      "price_pt_eur_mwh": 225.0,
+      "price_es_eur_mwh": 225.0,
+      "price_es_eur_kwh": 0.225,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 8,
+      "hour_label": "07:00-08:00",
+      "price_pt_eur_mwh": 216.45,
+      "price_es_eur_mwh": 216.45,
+      "price_es_eur_kwh": 0.21645,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 9,
+      "hour_label": "08:00-09:00",
+      "price_pt_eur_mwh": 218.65,
+      "price_es_eur_mwh": 218.65,
+      "price_es_eur_kwh": 0.21865,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 10,
+      "hour_label": "09:00-10:00",
+      "price_pt_eur_mwh": 210.0,
+      "price_es_eur_mwh": 210.0,
+      "price_es_eur_kwh": 0.21,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 11,
+      "hour_label": "10:00-11:00",
+      "price_pt_eur_mwh": 207.54,
+      "price_es_eur_mwh": 207.54,
+      "price_es_eur_kwh": 0.20754,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 12,
+      "hour_label": "11:00-12:00",
+      "price_pt_eur_mwh": 205.0,
+      "price_es_eur_mwh": 205.0,
+      "price_es_eur_kwh": 0.205,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 13,
+      "hour_label": "12:00-13:00",
+      "price_pt_eur_mwh": 200.0,
+      "price_es_eur_mwh": 200.0,
+      "price_es_eur_kwh": 0.2,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 14,
+      "hour_label": "13:00-14:00",
+      "price_pt_eur_mwh": 198.2,
+      "price_es_eur_mwh": 198.2,
+      "price_es_eur_kwh": 0.1982,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 15,
+      "hour_label": "14:00-15:00",
+      "price_pt_eur_mwh": 198.2,
+      "price_es_eur_mwh": 198.2,
+      "price_es_eur_kwh": 0.1982,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 16,
+      "hour_label": "15:00-16:00",
+      "price_pt_eur_mwh": 198.2,
+      "price_es_eur_mwh": 198.2,
+      "price_es_eur_kwh": 0.1982,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 17,
+      "hour_label": "16:00-17:00",
+      "price_pt_eur_mwh": 195.5,
+      "price_es_eur_mwh": 195.5,
+      "price_es_eur_kwh": 0.1955,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 18,
+      "hour_label": "17:00-18:00",
+      "price_pt_eur_mwh": 192.87,
+      "price_es_eur_mwh": 192.87,
+      "price_es_eur_kwh": 0.19287,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 19,
+      "hour_label": "18:00-19:00",
+      "price_pt_eur_mwh": 192.5,
+      "price_es_eur_mwh": 192.5,
+      "price_es_eur_kwh": 0.1925,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 20,
+      "hour_label": "19:00-20:00",
+      "price_pt_eur_mwh": 192.37,
+      "price_es_eur_mwh": 192.37,
+      "price_es_eur_kwh": 0.19237,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 21,
+      "hour_label": "20:00-21:00",
+      "price_pt_eur_mwh": 192.37,
+      "price_es_eur_mwh": 192.37,
+      "price_es_eur_kwh": 0.19237,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 22,
+      "hour_label": "21:00-22:00",
+      "price_pt_eur_mwh": 192.37,
+      "price_es_eur_mwh": 192.37,
+      "price_es_eur_kwh": 0.19237,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 23,
+      "hour_label": "22:00-23:00",
+      "price_pt_eur_mwh": 192.49,
+      "price_es_eur_mwh": 192.49,
+      "price_es_eur_kwh": 0.19249,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 24,
+      "hour_label": "23:00-24:00",
+      "price_pt_eur_mwh": 192.51,
+      "price_es_eur_mwh": 192.51,
+      "price_es_eur_kwh": 0.19251,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 25,
+      "hour_label": "24:00-24:00",
+      "price_pt_eur_mwh": 192.5,
+      "price_es_eur_mwh": 192.5,
+      "price_es_eur_kwh": 0.1925,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 26,
+      "hour_label": "25:00-24:00",
+      "price_pt_eur_mwh": 195.0,
+      "price_es_eur_mwh": 195.0,
+      "price_es_eur_kwh": 0.195,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 27,
+      "hour_label": "26:00-24:00",
+      "price_pt_eur_mwh": 195.5,
+      "price_es_eur_mwh": 195.5,
+      "price_es_eur_kwh": 0.1955,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 28,
+      "hour_label": "27:00-24:00",
+      "price_pt_eur_mwh": 192.87,
+      "price_es_eur_mwh": 192.87,
+      "price_es_eur_kwh": 0.19287,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 29,
+      "hour_label": "28:00-24:00",
+      "price_pt_eur_mwh": 192.55,
+      "price_es_eur_mwh": 192.55,
+      "price_es_eur_kwh": 0.19255,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 30,
+      "hour_label": "29:00-24:00",
+      "price_pt_eur_mwh": 200.0,
+      "price_es_eur_mwh": 200.0,
+      "price_es_eur_kwh": 0.2,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 31,
+      "hour_label": "30:00-24:00",
+      "price_pt_eur_mwh": 203.54,
+      "price_es_eur_mwh": 203.54,
+      "price_es_eur_kwh": 0.20354,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 32,
+      "hour_label": "31:00-24:00",
+      "price_pt_eur_mwh": 208.05,
+      "price_es_eur_mwh": 208.05,
+      "price_es_eur_kwh": 0.20805,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 33,
+      "hour_label": "32:00-24:00",
+      "price_pt_eur_mwh": 225.81,
+      "price_es_eur_mwh": 225.81,
+      "price_es_eur_kwh": 0.22581,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 34,
+      "hour_label": "33:00-24:00",
+      "price_pt_eur_mwh": 227.36,
+      "price_es_eur_mwh": 227.36,
+      "price_es_eur_kwh": 0.22736,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 35,
+      "hour_label": "34:00-24:00",
+      "price_pt_eur_mwh": 225.8,
+      "price_es_eur_mwh": 225.8,
+      "price_es_eur_kwh": 0.2258,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 36,
+      "hour_label": "35:00-24:00",
+      "price_pt_eur_mwh": 215.98,
+      "price_es_eur_mwh": 215.98,
+      "price_es_eur_kwh": 0.21598,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 37,
+      "hour_label": "36:00-24:00",
+      "price_pt_eur_mwh": 215.0,
+      "price_es_eur_mwh": 215.0,
+      "price_es_eur_kwh": 0.215,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 38,
+      "hour_label": "37:00-24:00",
+      "price_pt_eur_mwh": 198.22,
+      "price_es_eur_mwh": 198.22,
+      "price_es_eur_kwh": 0.19822,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 39,
+      "hour_label": "38:00-24:00",
+      "price_pt_eur_mwh": 198.22,
+      "price_es_eur_mwh": 198.22,
+      "price_es_eur_kwh": 0.19822,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 40,
+      "hour_label": "39:00-24:00",
+      "price_pt_eur_mwh": 198.0,
+      "price_es_eur_mwh": 198.0,
+      "price_es_eur_kwh": 0.198,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 41,
+      "hour_label": "40:00-24:00",
+      "price_pt_eur_mwh": 198.36,
+      "price_es_eur_mwh": 198.36,
+      "price_es_eur_kwh": 0.19836,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 42,
+      "hour_label": "41:00-24:00",
+      "price_pt_eur_mwh": 192.16,
+      "price_es_eur_mwh": 192.16,
+      "price_es_eur_kwh": 0.19216,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 43,
+      "hour_label": "42:00-24:00",
+      "price_pt_eur_mwh": 189.0,
+      "price_es_eur_mwh": 189.0,
+      "price_es_eur_kwh": 0.189,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 44,
+      "hour_label": "43:00-24:00",
+      "price_pt_eur_mwh": 184.0,
+      "price_es_eur_mwh": 184.0,
+      "price_es_eur_kwh": 0.184,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 45,
+      "hour_label": "44:00-24:00",
+      "price_pt_eur_mwh": 183.2,
+      "price_es_eur_mwh": 183.2,
+      "price_es_eur_kwh": 0.1832,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 46,
+      "hour_label": "45:00-24:00",
+      "price_pt_eur_mwh": 180.0,
+      "price_es_eur_mwh": 180.0,
+      "price_es_eur_kwh": 0.18,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 47,
+      "hour_label": "46:00-24:00",
+      "price_pt_eur_mwh": 179.0,
+      "price_es_eur_mwh": 179.0,
+      "price_es_eur_kwh": 0.179,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 48,
+      "hour_label": "47:00-24:00",
+      "price_pt_eur_mwh": 174.95,
+      "price_es_eur_mwh": 174.95,
+      "price_es_eur_kwh": 0.17495,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 49,
+      "hour_label": "48:00-24:00",
+      "price_pt_eur_mwh": 169.0,
+      "price_es_eur_mwh": 169.0,
+      "price_es_eur_kwh": 0.169,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 50,
+      "hour_label": "49:00-24:00",
+      "price_pt_eur_mwh": 166.6,
+      "price_es_eur_mwh": 166.6,
+      "price_es_eur_kwh": 0.1666,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 51,
+      "hour_label": "50:00-24:00",
+      "price_pt_eur_mwh": 169.0,
+      "price_es_eur_mwh": 169.0,
+      "price_es_eur_kwh": 0.169,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 52,
+      "hour_label": "51:00-24:00",
+      "price_pt_eur_mwh": 171.93,
+      "price_es_eur_mwh": 171.93,
+      "price_es_eur_kwh": 0.17193,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 53,
+      "hour_label": "52:00-24:00",
+      "price_pt_eur_mwh": 173.86,
+      "price_es_eur_mwh": 173.86,
+      "price_es_eur_kwh": 0.17386,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 54,
+      "hour_label": "53:00-24:00",
+      "price_pt_eur_mwh": 175.0,
+      "price_es_eur_mwh": 175.0,
+      "price_es_eur_kwh": 0.175,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 55,
+      "hour_label": "54:00-24:00",
+      "price_pt_eur_mwh": 176.55,
+      "price_es_eur_mwh": 176.55,
+      "price_es_eur_kwh": 0.17655,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 56,
+      "hour_label": "55:00-24:00",
+      "price_pt_eur_mwh": 179.5,
+      "price_es_eur_mwh": 179.5,
+      "price_es_eur_kwh": 0.1795,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 57,
+      "hour_label": "56:00-24:00",
+      "price_pt_eur_mwh": 179.0,
+      "price_es_eur_mwh": 179.0,
+      "price_es_eur_kwh": 0.179,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 58,
+      "hour_label": "57:00-24:00",
+      "price_pt_eur_mwh": 180.0,
+      "price_es_eur_mwh": 180.0,
+      "price_es_eur_kwh": 0.18,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 59,
+      "hour_label": "58:00-24:00",
+      "price_pt_eur_mwh": 179.0,
+      "price_es_eur_mwh": 179.0,
+      "price_es_eur_kwh": 0.179,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 60,
+      "hour_label": "59:00-24:00",
+      "price_pt_eur_mwh": 179.0,
+      "price_es_eur_mwh": 179.0,
+      "price_es_eur_kwh": 0.179,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 61,
+      "hour_label": "60:00-24:00",
+      "price_pt_eur_mwh": 175.0,
+      "price_es_eur_mwh": 175.0,
+      "price_es_eur_kwh": 0.175,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 62,
+      "hour_label": "61:00-24:00",
+      "price_pt_eur_mwh": 180.0,
+      "price_es_eur_mwh": 180.0,
+      "price_es_eur_kwh": 0.18,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 63,
+      "hour_label": "62:00-24:00",
+      "price_pt_eur_mwh": 183.24,
+      "price_es_eur_mwh": 183.24,
+      "price_es_eur_kwh": 0.18324,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 64,
+      "hour_label": "63:00-24:00",
+      "price_pt_eur_mwh": 190.0,
+      "price_es_eur_mwh": 190.0,
+      "price_es_eur_kwh": 0.19,
+      "level": "cheap"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 65,
+      "hour_label": "64:00-24:00",
+      "price_pt_eur_mwh": 192.16,
+      "price_es_eur_mwh": 192.16,
+      "price_es_eur_kwh": 0.19216,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 66,
+      "hour_label": "65:00-24:00",
+      "price_pt_eur_mwh": 198.54,
+      "price_es_eur_mwh": 198.54,
+      "price_es_eur_kwh": 0.19854,
+      "level": "medium"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 67,
+      "hour_label": "66:00-24:00",
+      "price_pt_eur_mwh": 228.04,
+      "price_es_eur_mwh": 228.04,
+      "price_es_eur_kwh": 0.22804,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 68,
+      "hour_label": "67:00-24:00",
+      "price_pt_eur_mwh": 235.99,
+      "price_es_eur_mwh": 235.99,
+      "price_es_eur_kwh": 0.23599,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 69,
+      "hour_label": "68:00-24:00",
+      "price_pt_eur_mwh": 238.0,
+      "price_es_eur_mwh": 238.0,
+      "price_es_eur_kwh": 0.238,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 70,
+      "hour_label": "69:00-24:00",
+      "price_pt_eur_mwh": 227.36,
+      "price_es_eur_mwh": 227.36,
+      "price_es_eur_kwh": 0.22736,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 71,
+      "hour_label": "70:00-24:00",
+      "price_pt_eur_mwh": 237.7,
+      "price_es_eur_mwh": 237.7,
+      "price_es_eur_kwh": 0.2377,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 72,
+      "hour_label": "71:00-24:00",
+      "price_pt_eur_mwh": 240.1,
+      "price_es_eur_mwh": 240.1,
+      "price_es_eur_kwh": 0.2401,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 73,
+      "hour_label": "72:00-24:00",
+      "price_pt_eur_mwh": 237.36,
+      "price_es_eur_mwh": 237.36,
+      "price_es_eur_kwh": 0.23736,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 74,
+      "hour_label": "73:00-24:00",
+      "price_pt_eur_mwh": 239.28,
+      "price_es_eur_mwh": 239.28,
+      "price_es_eur_kwh": 0.23928,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 75,
+      "hour_label": "74:00-24:00",
+      "price_pt_eur_mwh": 240.0,
+      "price_es_eur_mwh": 240.0,
+      "price_es_eur_kwh": 0.24,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 76,
+      "hour_label": "75:00-24:00",
+      "price_pt_eur_mwh": 240.1,
+      "price_es_eur_mwh": 240.1,
+      "price_es_eur_kwh": 0.2401,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 77,
+      "hour_label": "76:00-24:00",
+      "price_pt_eur_mwh": 239.28,
+      "price_es_eur_mwh": 239.28,
+      "price_es_eur_kwh": 0.23928,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 78,
+      "hour_label": "77:00-24:00",
+      "price_pt_eur_mwh": 239.28,
+      "price_es_eur_mwh": 239.28,
+      "price_es_eur_kwh": 0.23928,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 79,
+      "hour_label": "78:00-24:00",
+      "price_pt_eur_mwh": 240.0,
+      "price_es_eur_mwh": 240.0,
+      "price_es_eur_kwh": 0.24,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 80,
+      "hour_label": "79:00-24:00",
+      "price_pt_eur_mwh": 240.1,
+      "price_es_eur_mwh": 240.1,
+      "price_es_eur_kwh": 0.2401,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 81,
+      "hour_label": "80:00-24:00",
+      "price_pt_eur_mwh": 240.0,
+      "price_es_eur_mwh": 240.0,
+      "price_es_eur_kwh": 0.24,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 82,
+      "hour_label": "81:00-24:00",
+      "price_pt_eur_mwh": 240.86,
+      "price_es_eur_mwh": 240.86,
+      "price_es_eur_kwh": 0.24086,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 83,
+      "hour_label": "82:00-24:00",
+      "price_pt_eur_mwh": 241.46,
+      "price_es_eur_mwh": 241.46,
+      "price_es_eur_kwh": 0.24146,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 84,
+      "hour_label": "83:00-24:00",
+      "price_pt_eur_mwh": 242.0,
+      "price_es_eur_mwh": 242.0,
+      "price_es_eur_kwh": 0.242,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 85,
+      "hour_label": "84:00-24:00",
+      "price_pt_eur_mwh": 242.6,
+      "price_es_eur_mwh": 242.6,
+      "price_es_eur_kwh": 0.2426,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 86,
+      "hour_label": "85:00-24:00",
+      "price_pt_eur_mwh": 242.6,
+      "price_es_eur_mwh": 242.6,
+      "price_es_eur_kwh": 0.2426,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 87,
+      "hour_label": "86:00-24:00",
+      "price_pt_eur_mwh": 242.22,
+      "price_es_eur_mwh": 242.22,
+      "price_es_eur_kwh": 0.24222,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 88,
+      "hour_label": "87:00-24:00",
+      "price_pt_eur_mwh": 240.1,
+      "price_es_eur_mwh": 240.1,
+      "price_es_eur_kwh": 0.2401,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 89,
+      "hour_label": "88:00-24:00",
+      "price_pt_eur_mwh": 243.54,
+      "price_es_eur_mwh": 243.54,
+      "price_es_eur_kwh": 0.24354,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 90,
+      "hour_label": "89:00-24:00",
+      "price_pt_eur_mwh": 242.6,
+      "price_es_eur_mwh": 242.6,
+      "price_es_eur_kwh": 0.2426,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 91,
+      "hour_label": "90:00-24:00",
+      "price_pt_eur_mwh": 242.0,
+      "price_es_eur_mwh": 242.0,
+      "price_es_eur_kwh": 0.242,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 92,
+      "hour_label": "91:00-24:00",
+      "price_pt_eur_mwh": 239.28,
+      "price_es_eur_mwh": 239.28,
+      "price_es_eur_kwh": 0.23928,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 93,
+      "hour_label": "92:00-24:00",
+      "price_pt_eur_mwh": 239.28,
+      "price_es_eur_mwh": 239.28,
+      "price_es_eur_kwh": 0.23928,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 94,
+      "hour_label": "93:00-24:00",
+      "price_pt_eur_mwh": 237.7,
+      "price_es_eur_mwh": 237.7,
+      "price_es_eur_kwh": 0.2377,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 95,
+      "hour_label": "94:00-24:00",
+      "price_pt_eur_mwh": 234.47,
+      "price_es_eur_mwh": 234.47,
+      "price_es_eur_kwh": 0.23447,
+      "level": "expensive"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "hour": 96,
+      "hour_label": "95:00-24:00",
+      "price_pt_eur_mwh": 232.28,
+      "price_es_eur_mwh": 232.28,
+      "price_es_eur_kwh": 0.23228,
+      "level": "expensive"
+    }
+  ]
+}
