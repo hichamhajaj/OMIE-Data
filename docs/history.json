@@ -1,23 +1,7 @@
 {
-  "updated_at": "2026-12-12T09:15:15.438404",
+  "updated_at": "2026-12-13T04:44:01.008026",
   "days_count": 90,
   "days": [
-    {
-      "date": "2026-09-11",
-      "average_price": 0.1445,
-      "min_price": 0.01001,
-      "max_price": 0.25001,
-      "cheapest_hour": {
-        "hour": 59,
-        "hour_label": "58:00-24:00",
-        "price": 0.01001
-      },
-      "most_expensive_hour": {
-        "hour": 84,
-        "hour_label": "83:00-24:00",
-        "price": 0.25001
-      }
-    },
     {
       "date": "2026-09-12",
       "average_price": 0.11828,
@@ -1440,6 +1424,22 @@
         "hour": 93,
         "hour_label": "92:00-24:00",
         "price": 0.23905
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "average_price": 0.20141,
+      "min_price": 0.15106,
+      "max_price": 0.24326,
+      "cheapest_hour": {
+        "hour": 58,
+        "hour_label": "57:00-24:00",
+        "price": 0.15106
+      },
+      "most_expensive_hour": {
+        "hour": 72,
+        "hour_label": "71:00-24:00",
+        "price": 0.24326
       }
     }
   ]
